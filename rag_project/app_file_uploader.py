@@ -34,6 +34,7 @@ if "service" not in st.session_state:
     st.session_state["service"] = KnowledgeBaseService()
 
 if uploaded_file is not None:
+    # 第 1 步：先拿到用户上传文件的基础信息，方便页面展示
     # 提取文件的信息
     file_name = uploaded_file.name
     file_type = uploaded_file.type
@@ -47,5 +48,7 @@ if uploaded_file is not None:
 
     with st.spinner("正在处理中..."):
         time.sleep(1)
+        # 第 2 步：把文本内容和文件名交给知识库服务，完成切分、向量化、入库
         result = st.session_state["service"].upload_by_str(text, file_name)
+        # 第 3 步：把入库结果回显到页面上，提示用户是否成功
         st.write(result)

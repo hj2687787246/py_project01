@@ -4,11 +4,14 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="583fda36-5091-4a66-a23f-d97eaa556da8" name="更改" comment="3.27 RAG知识库服务">
+    <list default="true" id="583fda36-5091-4a66-a23f-d97eaa556da8" name="更改" comment="3.27 RAG长期会话记忆">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/RAG/app_file_uploader.py" beforeDir="false" afterPath="$PROJECT_DIR$/rag_project/app_file_uploader.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/RAG/config_data.py" beforeDir="false" afterPath="$PROJECT_DIR$/rag_project/config_data.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/RAG/knowledge_base.py" beforeDir="false" afterPath="$PROJECT_DIR$/rag_project/knowledge_base.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/rag_project/app_file_uploader.py" beforeDir="false" afterPath="$PROJECT_DIR$/rag_project/app_file_uploader.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/rag_project/config_data.py" beforeDir="false" afterPath="$PROJECT_DIR$/rag_project/config_data.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/rag_project/file_history_store.py" beforeDir="false" afterPath="$PROJECT_DIR$/rag_project/file_history_store.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/rag_project/knowledge_base.py" beforeDir="false" afterPath="$PROJECT_DIR$/rag_project/knowledge_base.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/rag_project/rag.py" beforeDir="false" afterPath="$PROJECT_DIR$/rag_project/rag.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/rag_project/vector_stores.py" beforeDir="false" afterPath="$PROJECT_DIR$/rag_project/vector_stores.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -186,8 +189,10 @@
     "Python.main (1).executor": "Run",
     "Python.main.executor": "Run",
     "Python.my_fun.executor": "Run",
+    "Python.rag.executor": "Run",
     "Python.test_user_system (1).executor": "Run",
     "Python.test_user_system.executor": "Run",
+    "Python.vector_stores.executor": "Run",
     "Python.复习题1.executor": "Run",
     "Python.多态练习.executor": "Run",
     "Python.多继承练习.executor": "Run",
@@ -225,7 +230,7 @@
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "preferences.sourceCode.yaml",
+    "settings.editor.selected.configurable": "通义灵码",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
@@ -253,55 +258,7 @@
       <recent name="D:\Develop\Python-Project\py_project01\Depends + SQLAlchemy 2 分层\app" />
     </key>
   </component>
-  <component name="RunManager" selected="Python.knowledge_base">
-    <configuration name="24.内存向量存储" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="py_project01" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/qianwen/langchainRAG" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/qianwen/langchainRAG/24.内存向量存储.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
-    <configuration name="25.外部向量持久化存储" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="py_project01" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/qianwen/langchainRAG" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/qianwen/langchainRAG/25.外部向量持久化存储.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
+  <component name="RunManager" selected="Python.rag">
     <configuration name="26.向量检索构建提示词" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="py_project01" />
       <option name="ENV_FILES" value="" />
@@ -374,28 +331,76 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
+    <configuration name="rag" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="py_project01" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/rag_project" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/rag_project/rag.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="vector_stores" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="py_project01" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/rag_project" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/rag_project/vector_stores.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
     <list>
       <item itemvalue="Python.knowledge_base" />
-      <item itemvalue="Python.24.内存向量存储" />
-      <item itemvalue="Python.25.外部向量持久化存储" />
+      <item itemvalue="Python.rag" />
+      <item itemvalue="Python.vector_stores" />
       <item itemvalue="Python.26.向量检索构建提示词" />
       <item itemvalue="Python.27.RunnablePassthrough的使用" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.rag" />
+        <item itemvalue="Python.vector_stores" />
         <item itemvalue="Python.knowledge_base" />
         <item itemvalue="Python.27.RunnablePassthrough的使用" />
         <item itemvalue="Python.26.向量检索构建提示词" />
-        <item itemvalue="Python.25.外部向量持久化存储" />
-        <item itemvalue="Python.24.内存向量存储" />
       </list>
     </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-PY-253.31033.139" />
-        <option value="bundled-python-sdk-2653e85de345-6d6dccd035ac-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.31033.139" />
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-PY-253.32098.74" />
+        <option value="bundled-python-sdk-1cd77e80b48f-6d6dccd035ac-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.32098.74" />
       </set>
     </attachedChunks>
   </component>
@@ -452,23 +457,9 @@
       <workItem from="1774437845067" duration="3790000" />
       <workItem from="1774486904664" duration="121000" />
       <workItem from="1774487037015" duration="17786000" />
-      <workItem from="1774572151872" duration="25376000" />
-    </task>
-    <task id="LOCAL-00028" summary="3.21 codex修改">
-      <option name="closed" value="true" />
-      <created>1774081691698</created>
-      <option name="number" value="00028" />
-      <option name="presentableId" value="LOCAL-00028" />
-      <option name="project" value="LOCAL" />
-      <updated>1774081691698</updated>
-    </task>
-    <task id="LOCAL-00029" summary="3.21 jwt+token">
-      <option name="closed" value="true" />
-      <created>1774091446588</created>
-      <option name="number" value="00029" />
-      <option name="presentableId" value="LOCAL-00029" />
-      <option name="project" value="LOCAL" />
-      <updated>1774091446588</updated>
+      <workItem from="1774572151872" duration="28960000" />
+      <workItem from="1774612854994" duration="3026000" />
+      <workItem from="1774658625925" duration="1485000" />
     </task>
     <task id="LOCAL-00030" summary="3.21 jwt+token+管理员权限">
       <option name="closed" value="true" />
@@ -846,7 +837,23 @@
       <option name="project" value="LOCAL" />
       <updated>1774600907991</updated>
     </task>
-    <option name="localTasksCounter" value="77" />
+    <task id="LOCAL-00077" summary="3.27 RAG知识库服务">
+      <option name="closed" value="true" />
+      <created>1774608523923</created>
+      <option name="number" value="00077" />
+      <option name="presentableId" value="LOCAL-00077" />
+      <option name="project" value="LOCAL" />
+      <updated>1774608523923</updated>
+    </task>
+    <task id="LOCAL-00078" summary="3.27 RAG长期会话记忆">
+      <option name="closed" value="true" />
+      <created>1774614051037</created>
+      <option name="number" value="00078" />
+      <option name="presentableId" value="LOCAL-00078" />
+      <option name="project" value="LOCAL" />
+      <updated>1774614051037</updated>
+    </task>
+    <option name="localTasksCounter" value="79" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -867,7 +874,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="3.22 测试" />
     <MESSAGE value="3.22 项目分层重构" />
     <MESSAGE value="3.22 分页的统一封装,剥离自定义异常避免循环依赖" />
     <MESSAGE value="3.23 修复了一些已知bug" />
@@ -892,7 +898,8 @@
     <MESSAGE value="3.27 向量数据库" />
     <MESSAGE value="Merge remote-tracking branch 'origin/main'&#10;&#10;# Conflicts:&#10;#&#9;.idea/workspace.xml&#10;#&#9;qianwen/langchainRAG/24.内存向量存储.py&#10;#&#9;qianwen/langchainRAG/25.外部向量持久化存储.py&#10;#&#9;qianwen/langchainRAG/26.向量检索构建提示词.py&#10;#&#9;qianwen/langchainRAG/27.RunnablePassthrough的使用.py" />
     <MESSAGE value="3.27 RAG知识库服务" />
-    <option name="LAST_COMMIT_MESSAGE" value="3.27 RAG知识库服务" />
+    <MESSAGE value="3.27 RAG长期会话记忆" />
+    <option name="LAST_COMMIT_MESSAGE" value="3.27 RAG长期会话记忆" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -914,6 +921,7 @@
     <SUITE FILE_PATH="coverage/py_project01$NP75_.coverage" NAME="NP75 使用字典计数 覆盖结果" MODIFIED="1774010049366" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/牛客错题代码练习/3_20" />
     <SUITE FILE_PATH="coverage/py_project01$05__.coverage" NAME="05.提示词优化_金融文本分类 覆盖结果" MODIFIED="1774425718590" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/qianwen" />
     <SUITE FILE_PATH="coverage/py_project01$26_.coverage" NAME="26.向量检索构建提示词 覆盖结果" MODIFIED="1774592674422" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/qianwen/langchainRAG" />
+    <SUITE FILE_PATH="coverage/py_project01$rag.coverage" NAME="rag 覆盖结果" MODIFIED="1774614013660" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/rag_project" />
     <SUITE FILE_PATH="coverage/py_project01$fastapi_sqlalchemy_auth.coverage" NAME="fastapi_sqlalchemy_auth 覆盖结果" MODIFIED="1774413764044" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/fastapi_sqlalchemy_auth" />
     <SUITE FILE_PATH="coverage/py_project01$06.coverage" NAME="练习题06 覆盖结果" MODIFIED="1773226628606" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/第二章" />
     <SUITE FILE_PATH="coverage/py_project01$NP45_.coverage" NAME="NP45 禁止重复注册 覆盖结果" MODIFIED="1773837381988" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/牛客错题代码练习/3_18" />
@@ -971,6 +979,7 @@
     <SUITE FILE_PATH="coverage/py_project01$02____1_.coverage" NAME="02.爬虫-网页解析 (1) 覆盖结果" MODIFIED="1773649969412" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/第4章" />
     <SUITE FILE_PATH="coverage/py_project01$NP99_2.coverage" NAME="NP99 修改属性2 覆盖结果" MODIFIED="1774098188206" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/牛客错题代码练习/3_21" />
     <SUITE FILE_PATH="coverage/py_project01$NP16_offer.coverage" NAME="NP16 发送offer 覆盖结果" MODIFIED="1773747871923" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/牛客错题代码练习" />
+    <SUITE FILE_PATH="coverage/py_project01$vector_stores.coverage" NAME="vector_stores 覆盖结果" MODIFIED="1774609412422" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/rag_project" />
     <SUITE FILE_PATH="coverage/py_project01$25_.coverage" NAME="25.外部向量持久化存储 覆盖结果" MODIFIED="1774589522548" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/qianwen/langchainRAG" />
     <SUITE FILE_PATH="coverage/py_project01$NP72_.coverage" NAME="NP72 生成字典 覆盖结果" MODIFIED="1774009569628" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/牛客错题代码练习/3_20" />
     <SUITE FILE_PATH="coverage/py_project01$00_ollama.coverage" NAME="00.调用本地ollama本地模型 覆盖结果" MODIFIED="1774422189821" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/qianwen" />
