@@ -68,6 +68,6 @@ def delete_session(session_id):
     os.remove(file_path)
     return True
 
-
+# 获取文件路径
 def _get_file_path(session_id):
     return os.path.join(settings.ui_session_directory, f"{session_id}.json")

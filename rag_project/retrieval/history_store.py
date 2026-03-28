@@ -62,3 +62,18 @@ class FileChatMessageHistory(BaseChatMessageHistory):
         # 第 5 步：清空会话历史，本质上就是把文件内容重置为空列表
         with open(self.file_path, "w", encoding="utf-8") as f:
             json.dump([], f)
+
+# 删除会话
+def delete_message_history(session_id):
+    file_path = _get_chat_history_path(session_id)
+    # 判断文件是否存在
+    if not os.path.exists(file_path):
+        return False
+
+    # 删除文件
+    os.remove(file_path)
+    return True
+
+# 获取文件路径
+def _get_chat_history_path(session_id):
+    return os.path.join(settings.chat_history_directory, session_id)
