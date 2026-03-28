@@ -28,9 +28,9 @@ k = 2
 
 # 文本切分配置
 # 文本分段后的最大长度
-chunk_size = 100
+chunk_size = 600
 # 相邻文本分段之间保留的重叠字符数
-chunk_overlap = 10
+chunk_overlap = 120
 # 文本切分时优先使用的分隔符，优先按段落、换行、中文标点来切
 separators = [
     "\n\n",
@@ -44,7 +44,7 @@ separators = [
     "",
 ]
 # 超过这个字符数的文本才会进入自动分段逻辑
-max_split_char_number = 100
+max_split_char_number = 600
 
 # 默认会话配置
 session_config = {

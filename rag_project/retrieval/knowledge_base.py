@@ -111,3 +111,46 @@ class KnowledgeBaseService:
         # 入库成功后，把 md5 保存起来，防止下次重复上传
         save_md5(md5_hex)
         return "内容已成功写入向量库。"
+
+    def upload_by_sections(self, sections: list[dict], file_name: str) -> str:
+        """把按章节拆分后的内容写入知识库"""
+        # 第 10 步：先把所有章节内容拼起来做一次整体去重，避免同一份文档重复上传
+        all_text = "\n".join(section["content"] for section in sections)
+        md5_hex = get_string_md5(all_text)
+        if check_md5(md5_hex):
+            return "内容已存在于知识库中，请勿重复上传。"
+
+        knowledge_chunks = []
+        metadata_list = []
+        create_time = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+
+        # 第 11 步：按章节逐块入库，保留标题层级信息，方便后续检索保留章节语义
+        for section in sections:
+            content = section["content"]
+            if len(content) > settings.max_split_char_number:
+                section_chunks = self.splitter.split_text(content)
+            else:
+                section_chunks = [content]
+
+            metadata = {
+                "source": file_name,
+                "create_time": create_time,
+                "operator": "测试",
+                "heading_1": section.get("heading_1", ""),
+                "heading_2": section.get("heading_2", ""),
+                "heading_3": section.get("heading_3", ""),
+            }
+
+            knowledge_chunks.extend(section_chunks)
+            metadata_list.extend([metadata for _ in section_chunks])
+
+        if not knowledge_chunks:
+            return "文档中没有可写入的内容。"
+
+        self.chroma.add_texts(
+            texts=knowledge_chunks,
+            metadatas=metadata_list,
+        )
+
+        save_md5(md5_hex)
+        return "内容已按章节写入向量库。"
