@@ -34,6 +34,25 @@ Integration test:
 python tests/test_user_system.py
 ```
 
+## RAG Project
+
+- Small RAG project organized by `data / retrieval / generation`: [rag_project](/D:/Develop/Python-Project/py_project01/rag_project)
+- Subproject guide: [README.md](/D:/Develop/Python-Project/py_project01/rag_project/README.md)
+- Chat entry: [app_qa.py](/D:/Develop/Python-Project/py_project01/rag_project/app_qa.py)
+- Upload entry: [app_file_uploader.py](/D:/Develop/Python-Project/py_project01/rag_project/app_file_uploader.py)
+
+Run the chat UI:
+
+```bash
+streamlit run .\rag_project\app_qa.py
+```
+
+Run the upload UI:
+
+```bash
+streamlit run .\rag_project\app_file_uploader.py
+```
+
 ## Notes
 
 - FastAPI demos use local SQLite database files generated at runtime.

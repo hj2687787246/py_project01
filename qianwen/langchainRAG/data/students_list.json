@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "李静",
+    "gender": "女",
+    "score": 91,
+    "remark": "擅长文本摘要任务"
+  },
+  {
+    "id": 2,
+    "name": "王磊",
+    "gender": "男",
+    "score": 87,
+    "remark": "熟悉向量检索基础"
+  },
+  {
+    "id": 3,
+    "name": "陈雪",
+    "gender": "女",
+    "score": 95,
+    "remark": "正在练习 Prompt 设计"
+  }
+]

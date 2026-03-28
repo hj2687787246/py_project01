@@ -1,0 +1,37 @@
+{
+  "company": "未来智能科技",
+  "department": {
+    "name": "AI应用研发部",
+    "manager": "赵阳",
+    "employees": [
+      {
+        "name": "刘晨",
+        "role": "算法工程师",
+        "skills": [
+          "RAG",
+          "Embedding",
+          "LangChain"
+        ]
+      },
+      {
+        "name": "孙悦",
+        "role": "后端工程师",
+        "skills": [
+          "Python",
+          "FastAPI",
+          "MySQL"
+        ]
+      }
+    ]
+  },
+  "projects": [
+    {
+      "name": "知识库问答系统",
+      "status": "进行中"
+    },
+    {
+      "name": "企业文档检索平台",
+      "status": "已上线"
+    }
+  ]
+}

@@ -4,15 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="583fda36-5091-4a66-a23f-d97eaa556da8" name="更改" comment="3.27 RAG长期会话记忆">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/rag_project/app_file_uploader.py" beforeDir="false" afterPath="$PROJECT_DIR$/rag_project/app_file_uploader.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/rag_project/config_data.py" beforeDir="false" afterPath="$PROJECT_DIR$/rag_project/config_data.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/rag_project/file_history_store.py" beforeDir="false" afterPath="$PROJECT_DIR$/rag_project/file_history_store.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/rag_project/knowledge_base.py" beforeDir="false" afterPath="$PROJECT_DIR$/rag_project/knowledge_base.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/rag_project/rag.py" beforeDir="false" afterPath="$PROJECT_DIR$/rag_project/rag.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/rag_project/vector_stores.py" beforeDir="false" afterPath="$PROJECT_DIR$/rag_project/vector_stores.py" afterDir="false" />
-    </list>
+    <list default="true" id="583fda36-5091-4a66-a23f-d97eaa556da8" name="更改" comment="3.28 聊天页面搭建，项目分层" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -183,6 +175,7 @@
     "Python.NP9 十六进制数字的大小.executor": "Run",
     "Python.NP95 兔子的数量.executor": "Run",
     "Python.NP99 修改属性2.executor": "Run",
+    "Python.app_file_uploader.executor": "Run",
     "Python.fastapi_sqlalchemy_auth.executor": "Run",
     "Python.file_define.executor": "Run",
     "Python.knowledge_base.executor": "Run",
@@ -258,31 +251,7 @@
       <recent name="D:\Develop\Python-Project\py_project01\Depends + SQLAlchemy 2 分层\app" />
     </key>
   </component>
-  <component name="RunManager" selected="Python.rag">
-    <configuration name="26.向量检索构建提示词" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="py_project01" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/qianwen/langchainRAG" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/qianwen/langchainRAG/26.向量检索构建提示词.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
+  <component name="RunManager" selected="Python.app_file_uploader">
     <configuration name="27.RunnablePassthrough的使用" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="py_project01" />
       <option name="ENV_FILES" value="" />
@@ -299,6 +268,30 @@
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="RUN_TOOL" value="" />
       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/qianwen/langchainRAG/27.RunnablePassthrough的使用.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="app_file_uploader" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="py_project01" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/rag_project" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/rag_project/app_file_uploader.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -380,19 +373,19 @@
       <method v="2" />
     </configuration>
     <list>
+      <item itemvalue="Python.app_file_uploader" />
       <item itemvalue="Python.knowledge_base" />
       <item itemvalue="Python.rag" />
       <item itemvalue="Python.vector_stores" />
-      <item itemvalue="Python.26.向量检索构建提示词" />
       <item itemvalue="Python.27.RunnablePassthrough的使用" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.app_file_uploader" />
         <item itemvalue="Python.rag" />
         <item itemvalue="Python.vector_stores" />
         <item itemvalue="Python.knowledge_base" />
         <item itemvalue="Python.27.RunnablePassthrough的使用" />
-        <item itemvalue="Python.26.向量检索构建提示词" />
       </list>
     </recent_temporary>
   </component>
@@ -459,39 +452,7 @@
       <workItem from="1774487037015" duration="17786000" />
       <workItem from="1774572151872" duration="28960000" />
       <workItem from="1774612854994" duration="3026000" />
-      <workItem from="1774658625925" duration="1485000" />
-    </task>
-    <task id="LOCAL-00030" summary="3.21 jwt+token+管理员权限">
-      <option name="closed" value="true" />
-      <created>1774096676332</created>
-      <option name="number" value="00030" />
-      <option name="presentableId" value="LOCAL-00030" />
-      <option name="project" value="LOCAL" />
-      <updated>1774096676332</updated>
-    </task>
-    <task id="LOCAL-00031" summary="3.21 NP76-NP100">
-      <option name="closed" value="true" />
-      <created>1774098861862</created>
-      <option name="number" value="00031" />
-      <option name="presentableId" value="LOCAL-00031" />
-      <option name="project" value="LOCAL" />
-      <updated>1774098861862</updated>
-    </task>
-    <task id="LOCAL-00032" summary="3.22 显式写入 Unix 时间戳，避免时区和 naive datetime 的解释差异">
-      <option name="closed" value="true" />
-      <created>1774143962339</created>
-      <option name="number" value="00032" />
-      <option name="presentableId" value="LOCAL-00032" />
-      <option name="project" value="LOCAL" />
-      <updated>1774143962339</updated>
-    </task>
-    <task id="LOCAL-00033" summary="3.22 添加全局异常、自定义异常、logger日志">
-      <option name="closed" value="true" />
-      <created>1774146900748</created>
-      <option name="number" value="00033" />
-      <option name="presentableId" value="LOCAL-00033" />
-      <option name="project" value="LOCAL" />
-      <updated>1774146900748</updated>
+      <workItem from="1774658625925" duration="8041000" />
     </task>
     <task id="LOCAL-00034" summary="3.22 修复日志异常">
       <option name="closed" value="true" />
@@ -853,7 +814,39 @@
       <option name="project" value="LOCAL" />
       <updated>1774614051037</updated>
     </task>
-    <option name="localTasksCounter" value="79" />
+    <task id="LOCAL-00079" summary="3.27 RAG长期会话记忆">
+      <option name="closed" value="true" />
+      <created>1774660284862</created>
+      <option name="number" value="00079" />
+      <option name="presentableId" value="LOCAL-00079" />
+      <option name="project" value="LOCAL" />
+      <updated>1774660284862</updated>
+    </task>
+    <task id="LOCAL-00080" summary="3.28 聊天页面搭建">
+      <option name="closed" value="true" />
+      <created>1774663544926</created>
+      <option name="number" value="00080" />
+      <option name="presentableId" value="LOCAL-00080" />
+      <option name="project" value="LOCAL" />
+      <updated>1774663544926</updated>
+    </task>
+    <task id="LOCAL-00081" summary="3.28 聊天页面搭建，项目分层">
+      <option name="closed" value="true" />
+      <created>1774666756232</created>
+      <option name="number" value="00081" />
+      <option name="presentableId" value="LOCAL-00081" />
+      <option name="project" value="LOCAL" />
+      <updated>1774666756232</updated>
+    </task>
+    <task id="LOCAL-00082" summary="3.28 聊天页面搭建，项目分层">
+      <option name="closed" value="true" />
+      <created>1774666784846</created>
+      <option name="number" value="00082" />
+      <option name="presentableId" value="LOCAL-00082" />
+      <option name="project" value="LOCAL" />
+      <updated>1774666784846</updated>
+    </task>
+    <option name="localTasksCounter" value="83" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -874,8 +867,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="3.22 项目分层重构" />
-    <MESSAGE value="3.22 分页的统一封装,剥离自定义异常避免循环依赖" />
     <MESSAGE value="3.23 修复了一些已知bug" />
     <MESSAGE value="3.23 建表自动创建管理员账号" />
     <MESSAGE value="3.23 完善环境变量配置、增强密码验证、接口限流、给高频查询字段加索引、密码校验" />
@@ -899,7 +890,9 @@
     <MESSAGE value="Merge remote-tracking branch 'origin/main'&#10;&#10;# Conflicts:&#10;#&#9;.idea/workspace.xml&#10;#&#9;qianwen/langchainRAG/24.内存向量存储.py&#10;#&#9;qianwen/langchainRAG/25.外部向量持久化存储.py&#10;#&#9;qianwen/langchainRAG/26.向量检索构建提示词.py&#10;#&#9;qianwen/langchainRAG/27.RunnablePassthrough的使用.py" />
     <MESSAGE value="3.27 RAG知识库服务" />
     <MESSAGE value="3.27 RAG长期会话记忆" />
-    <option name="LAST_COMMIT_MESSAGE" value="3.27 RAG长期会话记忆" />
+    <MESSAGE value="3.28 聊天页面搭建" />
+    <MESSAGE value="3.28 聊天页面搭建，项目分层" />
+    <option name="LAST_COMMIT_MESSAGE" value="3.28 聊天页面搭建，项目分层" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -920,8 +913,8 @@
     <SUITE FILE_PATH="coverage/py_project01$test_user_system__1_.coverage" NAME="test_user_system (1) 覆盖结果" MODIFIED="1774185832602" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Depends + SQLAlchemy 2 分层/tests" />
     <SUITE FILE_PATH="coverage/py_project01$NP75_.coverage" NAME="NP75 使用字典计数 覆盖结果" MODIFIED="1774010049366" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/牛客错题代码练习/3_20" />
     <SUITE FILE_PATH="coverage/py_project01$05__.coverage" NAME="05.提示词优化_金融文本分类 覆盖结果" MODIFIED="1774425718590" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/qianwen" />
-    <SUITE FILE_PATH="coverage/py_project01$26_.coverage" NAME="26.向量检索构建提示词 覆盖结果" MODIFIED="1774592674422" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/qianwen/langchainRAG" />
     <SUITE FILE_PATH="coverage/py_project01$rag.coverage" NAME="rag 覆盖结果" MODIFIED="1774614013660" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/rag_project" />
+    <SUITE FILE_PATH="coverage/py_project01$26_.coverage" NAME="26.向量检索构建提示词 覆盖结果" MODIFIED="1774592674422" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/qianwen/langchainRAG" />
     <SUITE FILE_PATH="coverage/py_project01$fastapi_sqlalchemy_auth.coverage" NAME="fastapi_sqlalchemy_auth 覆盖结果" MODIFIED="1774413764044" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/fastapi_sqlalchemy_auth" />
     <SUITE FILE_PATH="coverage/py_project01$06.coverage" NAME="练习题06 覆盖结果" MODIFIED="1773226628606" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/第二章" />
     <SUITE FILE_PATH="coverage/py_project01$NP45_.coverage" NAME="NP45 禁止重复注册 覆盖结果" MODIFIED="1773837381988" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/牛客错题代码练习/3_18" />
@@ -929,6 +922,7 @@
     <SUITE FILE_PATH="coverage/py_project01$18_.coverage" NAME="18.临时会话记录 覆盖结果" MODIFIED="1774523953784" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/qianwen/langchainRAG" />
     <SUITE FILE_PATH="coverage/py_project01$07.coverage" NAME="练习题07 覆盖结果" MODIFIED="1773235402450" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/第二章" />
     <SUITE FILE_PATH="coverage/py_project01$01.coverage" NAME="练习题01 覆盖结果" MODIFIED="1773208846660" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/第二章" />
+    <SUITE FILE_PATH="coverage/py_project01$app_file_uploader.coverage" NAME="app_file_uploader 覆盖结果" MODIFIED="1774666140615" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/rag_project" />
     <SUITE FILE_PATH="coverage/py_project01$10_2.coverage" NAME="10.循环案例2 覆盖结果" MODIFIED="1773235049181" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/第二章" />
     <SUITE FILE_PATH="coverage/py_project01$03_langchainOllama.coverage" NAME="03.langchain访问Ollama本地大模型 覆盖结果" MODIFIED="1774438349123" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/qianwen/langchainRAG" />
     <SUITE FILE_PATH="coverage/py_project01$23_TextLoader__1_.coverage" NAME="23.TextLoader和文档分割器的使用 (1) 覆盖结果" MODIFIED="1774587308971" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/qianwen/langchainRAG" />
