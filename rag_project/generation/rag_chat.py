@@ -18,68 +18,6 @@ def print_prompt(prompt):
     print("-" * 20)
     return prompt
 
-
-# 下面这一组对象把 LangChain 的字符串结果包装成兼容 OpenAI 风格的响应结构。
-class _OpenAIResponseMessage(object):
-    # 保存非流式响应里的 message.content。
-    def __init__(self, content):
-        self.content = content
-
-
-class _OpenAIResponseChoice(object):
-    # 构造与 OpenAI choices[*].message 兼容的对象。
-    def __init__(self, content):
-        self.message = _OpenAIResponseMessage(content)
-
-
-class _OpenAIResponseDelta(object):
-    # 保存流式响应里的 delta.content。
-    def __init__(self, content):
-        self.content = content
-
-
-class _OpenAIResponseChunkChoice(object):
-    # 构造与 OpenAI 流式 chunk 兼容的 choice 对象。
-    def __init__(self, content):
-        self.delta = _OpenAIResponseDelta(content)
-
-
-class _OpenAIResponseChunk(object):
-    # 把单个文本分片包装成 choices[*].delta.content 结构。
-    def __init__(self, content):
-        self.choices = [_OpenAIResponseChunkChoice(content)]
-
-
-class _OpenAICompatResponse(object):
-    # 把完整文本包装成兼容的非流式响应对象。
-    def __init__(self, content):
-        self.content = content
-        self.choices = [_OpenAIResponseChoice(content)]
-
-    # 兼容按字符迭代的场景，便于旧代码复用。
-    def __iter__(self):
-        for char in self.content:
-            yield _OpenAIResponseChunk(char)
-
-
-# 适配器：把 LangChain 的 invoke/stream 统一成页面当前可直接消费的响应格式。
-class _ChainCompatAdapter(object):
-    # 持有真实的 LangChain 链对象。
-    def __init__(self, chain):
-        self._chain = chain
-
-    # 执行非流式调用，并把结果包装成兼容对象。
-    def invoke(self, value, config=None):
-        content = self._chain.invoke(value, config)
-        return _OpenAICompatResponse(content)
-
-    # 执行流式调用，并把每个分片包装成兼容对象。
-    def stream(self, value, config=None):
-        for chunk in self._chain.stream(value, config):
-            # 把分片包装成兼容对象。
-            yield _OpenAIResponseChunk(chunk)
-
-
 # RAG 服务：负责组装检索、Prompt、模型和会话记忆。
 class RagService(object):
     # 初始化向量检索、Prompt 模板、聊天模型和最终链路。
@@ -95,7 +33,8 @@ class RagService(object):
             ]
         )
         self.chat_model = ChatTongyi(model=settings.chat_model_name)
-        self.chain = _ChainCompatAdapter(self.__get_chain())
+        # 这里直接保留 LangChain 原生链对象，页面层直接消费字符串和字符串流。
+        self.chain = self.__get_chain()
 
     # 构建完整链路：检索上下文，拼装 Prompt，调用模型，再挂上会话历史。
     def __get_chain(self):
