@@ -8,3 +8,9 @@ __pycache__/
 !.env
 logs/
 **/logs/
+
+# Added before cleanup backup
+rag_project/chroma_db/
+rag_project/chat_history/
+rag_project/session/
+

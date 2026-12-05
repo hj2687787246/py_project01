@@ -139,6 +139,7 @@ class KnowledgeBaseService:
                 "heading_1": section.get("heading_1", ""),
                 "heading_2": section.get("heading_2", ""),
                 "heading_3": section.get("heading_3", ""),
+                "content_type": section.get("content_type", "paragraph"),
             }
 
             knowledge_chunks.extend(section_chunks)

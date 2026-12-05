@@ -24,7 +24,7 @@ chat_model_name = "qwen3-max"
 # Chroma 集合名称，相当于当前知识库使用的“表名”
 collection_name = "knowledge_base"
 # 向量匹配数
-k = 2
+k = 4
 
 # 文本切分配置
 # 文本分段后的最大长度
